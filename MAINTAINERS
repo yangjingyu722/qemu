@@ -2077,6 +2077,7 @@ F: include/hw/riscv/spacemit-k3.h
 F: include/hw/sd/spacemit-k3-sdhci.h
 F: tests/functional/riscv64/test_spacemit_k3.py
 F: tests/qtest/spacemit-k3-test.c
+F: tests/qtest/spacemit-k3-i2c-test.c
 
 Milk-V Duo
 M: Kuan-Wei Chiu <visitorckw@gmail.com>
